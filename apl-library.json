@@ -1,0 +1,20 @@
+{
+  "name": "django_cleanup",
+  "package": "django-cleanup",
+  "version": "1.0.0",
+  "title": "مكتبة django_cleanup — مكتبة django_cleanup للغة APL للغة APL",
+  "description": "مكتبة django_cleanup للغة APL. كلمات عربية للغة APL تلف حزمة django_cleanup.",
+  "entry": "django_cleanup_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-cleanup"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_cleanup"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_cleanup"
+}
